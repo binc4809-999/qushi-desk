@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T01:35:50+00:00",
+  "updated_at": "2026-12-08T01:36:53+00:00",
   "count": 8,
   "runners": [
     {
@@ -65,8 +65,8 @@
       "name": "crypto_monitor",
       "script": "monitor.py",
       "status": "waiting",
-      "last_message": "[monitor] 09:34:41 币池为空，等待 scanner 更新 …",
-      "updated_at": "2026-12-08T01:34:45+00:00",
+      "last_message": "[monitor] 09:36:51 币池为空，等待 scanner 更新 …",
+      "updated_at": "2026-12-08T01:36:53+00:00",
       "started_at": "2026-10-08T14:52:43+00:00",
       "venue": "加密"
     },
