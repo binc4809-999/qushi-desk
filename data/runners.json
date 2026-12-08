@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T22:08:44+00:00",
+  "updated_at": "2026-12-08T22:09:07+00:00",
   "count": 8,
   "runners": [
     {
@@ -8,8 +8,8 @@
       "name": "s_v3_binance_monitor",
       "script": "s_v3_binance_monitor.py",
       "status": "running",
-      "last_message": "[S-monitor] cycle=23633 matched=0/21 elapsed=27.1s",
-      "updated_at": "2026-12-08T22:04:01+00:00",
+      "last_message": "[S-monitor] cycle=23634 matched=0/21 elapsed=30.2s",
+      "updated_at": "2026-12-08T22:09:07+00:00",
       "started_at": "2026-09-09T23:45:00+00:00",
       "venue": "Binance",
       "notes": "PyCharm 运行配置 s_v3_binance_monitor。示例心跳。"
