@@ -10,3 +10,5 @@ _push_site.py
 Thumbs.db
 __pycache__/
 *.pyc
+interval_nest/state/
+interval_nest/logs/

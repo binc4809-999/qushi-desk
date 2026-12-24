@@ -19,6 +19,10 @@
 
 GitHub Pages 自带 Fastly CDN，静态文件足够支撑这个量级的**阅读**。若以后要更短的预警延迟，把 Cloudflare 接到 Pages 前面，或启用 `worker/`。
 
+## 区间套提示脚本
+
+`interval_nest/` 是 30m/5m/1m 结构提示脚本，只发 JSON / 邮件提示，不下单。环境变量与运行方式见 [interval_nest/README.md](interval_nest/README.md)。
+
 ## 本地预览
 
 ```
